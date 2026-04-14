@@ -1,23 +1,41 @@
 import { motion } from 'framer-motion';
+import { fadeUp } from '../utils/animations';
 
-function Contact() {
+function Contact({ language }) {
+  const content = {
+    pt: {
+      title: 'Contacto',
+      email: 'Email',
+      github: 'GitHub',
+      phone: 'Telefone'
+    },
+    en: {
+      title: 'Contact',
+      email: 'Email',
+      github: 'GitHub',
+      phone: 'Phone'
+    }
+  };
+
+  const t = content[language];
+
   return (
     <motion.section
       id="contact"
-      initial={{ opacity: 0, y: 40 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.7 }}
-      viewport={{ once: true }}
+      variants={fadeUp}
+      initial="hidden"
+      whileInView="visible"
+      viewport={{ once: true, amount: 0.2 }}
     >
-      <h2>Contacto</h2>
+      <h2>{t.title}</h2>
       <p>
-        Email: <a href="mailto:alfredomachono@example.com">alfredomachono@example.com</a>
+        {t.email}: <a href="mailto:alfredomachono@gmail.com">alfredomachono@gmail.com</a>
       </p>
       <p>
-        GitHub: <a href="https://github.com/alfredomachono" target="_blank" rel="noreferrer">github.com/alfredomachono</a>
+        {t.github}: <a href="https://github.com/alfredomachono-dev" target="_blank" rel="noreferrer">github.com/alfredomachono-dev</a>
       </p>
       <p>
-        Telefone: <a href="tel:+258840000000">+258 84 000 0000</a>
+        {t.phone}: <a href="tel:+258840000000">+258 84 000 0000</a>
       </p>
     </motion.section>
   );

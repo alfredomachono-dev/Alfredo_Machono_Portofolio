@@ -1,7 +1,11 @@
-function Footer() {
+function Footer({ language }) {
   return (
     <footer>
-      <p>© 2026 Alfredo Machono. Todos os direitos reservados.</p>
+      <p>
+        {language === 'pt'
+          ? '© 2026 Alfredo Machono. Todos os direitos reservados.'
+          : '© 2026 Alfredo Machono. All rights reserved.'}
+      </p>
     </footer>
   );
 }

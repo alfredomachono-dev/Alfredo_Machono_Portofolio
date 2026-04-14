@@ -1,31 +1,37 @@
 import { motion } from 'framer-motion';
+import { fadeUp, staggerContainer, zoomIn } from '../utils/animations';
 
-function Skills() {
+function Skills({ language }) {
+  const content = {
+    pt: {
+      title: 'Minhas Skills'
+    },
+    en: {
+      title: 'My Skills'
+    }
+  };
+
   const skills = [
-    "HTML", "CSS", "JavaScript", "React",
-    "PHP", "MySQL", "Java", "Spring Boot",
-    "Git", "GitHub"
+    'HTML', 'CSS', 'JavaScript', 'React',
+    'PHP', 'MySQL', 'Java', 'Spring Boot',
+    'Git', 'GitHub'
   ];
+
+  const t = content[language];
 
   return (
     <motion.section
       id="skills"
-      initial={{ opacity: 0, y: 40 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.7 }}
-      viewport={{ once: true }}
+      variants={staggerContainer}
+      initial="hidden"
+      whileInView="visible"
+      viewport={{ once: true, amount: 0.2 }}
     >
-      <h2>Minhas Skills</h2>
+      <motion.h2 variants={fadeUp}>{t.title}</motion.h2>
 
       <ul>
         {skills.map((skill, index) => (
-          <motion.li
-            key={index}
-            initial={{ opacity: 0, scale: 0.8 }}
-            whileInView={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.4, delay: index * 0.05 }}
-            viewport={{ once: true }}
-          >
+          <motion.li key={index} variants={zoomIn}>
             {skill}
           </motion.li>
         ))}
