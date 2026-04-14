@@ -1,7 +1,7 @@
 function Navbar({ theme, toggleTheme, language, toggleLanguage }) {
   return (
     <nav>
-      <h2>Alfredo</h2>
+      <h2>Alfredo Francisco Victor Machono</h2>
 
       <ul>
         <li><a href="#home">{language === 'pt' ? 'Home' : 'Home'}</a></li>

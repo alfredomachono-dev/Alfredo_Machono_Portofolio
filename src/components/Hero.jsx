@@ -4,14 +4,14 @@ import foto from '../assets/foto.png';
 function Hero({ language }) {
   const content = {
     pt: {
-      title: 'Olá, eu sou Alfredo Machono',
+      title: 'Alfredo Machono',
       text: 'Desenvolvedor em formação, com foco em desenvolvimento web, bases de dados e construção de sistemas modernos.',
       projects: 'Ver Projetos',
       contact: 'Contacto',
       cv: 'Baixar CV'
     },
     en: {
-      title: 'Hello, I am Alfredo Machono',
+      title: 'Alfredo Machono',
       text: 'Developer in training, focused on web development, databases, and building modern systems.',
       projects: 'View Projects',
       contact: 'Contact',

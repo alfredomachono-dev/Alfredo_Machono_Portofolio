@@ -2,8 +2,12 @@ import { useEffect, useState } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
+import Objective from './components/Objective';
+import Experience from './components/Experience';
 import Projects from './components/Projects';
 import Skills from './components/Skills';
+import Certificates from './components/Certificates';
+import Languages from './components/Languages';
 import Blog from './components/Blog';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
@@ -54,26 +58,30 @@ function App() {
   }
 
   return (
-    <div>
-      <ParticlesBackground />
-      <div className="cursor-glow"></div>
+  <div>
+    <ParticlesBackground />
+    <div className="cursor-glow"></div>
 
-      <Navbar
-        theme={theme}
-        toggleTheme={toggleTheme}
-        language={language}
-        toggleLanguage={toggleLanguage}
-      />
+    <Navbar
+      theme={theme}
+      toggleTheme={toggleTheme}
+      language={language}
+      toggleLanguage={toggleLanguage}
+    />
 
-      <Hero language={language} />
-      <About language={language} />
-      <Projects language={language} />
-      <Skills language={language} />
-      <Blog language={language} />
-      <Contact language={language} />
-      <Footer language={language} />
-    </div>
-  );
+    <Hero language={language} />
+    <About language={language} />
+    <Objective language={language} />
+    <Experience language={language} />
+    <Projects language={language} />
+    <Skills language={language} />
+    <Certificates language={language} />
+    <Languages language={language} />
+    <Blog language={language} />
+    <Contact language={language} />
+    <Footer language={language} />
+  </div>
+);
 }
 
 export default App;

@@ -5,11 +5,11 @@ function About({ language }) {
   const content = {
     pt: {
       title: 'Sobre Mim',
-      text: 'Sou Alfredo Machono, estudante de Engenharia Informática. Tenho interesse em criar aplicações web, sistemas orientados a objetos e soluções com base de dados. Ao longo da minha formação, venho desenvolvendo projetos práticos com HTML, CSS, JavaScript, React, PHP, MySQL, Java e Spring Boot.'
+      text: 'Sou Alfredo Machono, estudante de Engenharia de Software com forte interesse em desenvolvimento web e bases de dados. Possuo conhecimentos em PHP, MySQL, HTML, CSS e Java, com experiência na criação de sistemas funcionais e resolução de problemas técnicos. Busco oportunidades para aplicar e expandir minhas competências.'
     },
     en: {
       title: 'About Me',
-      text: 'I am Alfredo Machono, a Computer Engineering student. I am interested in building web applications, object-oriented systems, and database solutions. Throughout my academic journey, I have been developing practical projects with HTML, CSS, JavaScript, React, PHP, MySQL, Java, and Spring Boot.'
+      text: 'I am Alfredo Machono, a Software Engineering student with strong interest in web development and databases. I have knowledge in PHP, MySQL, HTML, CSS and Java, with experience in building functional systems and solving technical problems. I am looking for opportunities to apply and grow my skills.'
     }
   };
 
